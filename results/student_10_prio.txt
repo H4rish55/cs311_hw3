@@ -1,0 +1,15 @@
+PID	AT	BT	PRI	ST	FT	WT	TAT	RT
+1	0	8	3	0	8	0	8	0
+2	1	4	1	8	12	7	11	7
+3	2	9	2	23	32	21	30	21
+4	3	5	2	32	37	29	34	29
+5	5	2	4	50	52	45	47	45
+6	6	7	1	12	19	6	13	6
+7	7	3	3	47	50	40	43	40
+8	8	10	2	37	47	29	39	29
+9	10	6	4	52	58	42	48	42
+10	12	4	1	19	23	7	11	7
+
+Average Waiting Time: 22.60
+Average Turnaround Time: 28.40
+Average Response Time: 22.60
